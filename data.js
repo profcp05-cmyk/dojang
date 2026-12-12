@@ -54,3 +54,41 @@ const LV=['Not started','Learning','Drilling','Exam ready'];
 
 T.push(['Saju tulgi','사주 뚫기','Fundamentals','Four-direction thrust exercise.'],['Taegeuk Il Jang','태극 1장','Fundamentals','White belt pattern of 18 movements. It stands for heaven and new beginnings.']);
 const IL=['Turn left into a left walking stance: left low block.','Step forward into a right walking stance: right middle punch.','Turn around to your right into a right walking stance: right low block.','Step forward into a left walking stance: left middle punch.','Turn to face the front into a left front stance: left low block.','Stay in the stance: right middle punch.','Move the right foot into a right walking stance to the right: left inward block.','Step forward into a left walking stance: right middle punch.','Turn around to your left into a left walking stance: right inward block.','Step forward into a right walking stance: left middle punch.','Turn to face the front into a right front stance: right low block.','Stay in the stance: left middle punch.','Turn left into a left walking stance: left high block.','Right front kick, land in a right walking stance: right middle punch.','Turn around to your right into a right walking stance: right high block.','Left front kick, land in a left walking stance: left middle punch.','Turn to face the back into a left front stance: left low block.','Step into a right front stance: right middle punch with a kihap. Then turn back to ready stance.'];
+E.push('Jumping jacks (seconds)','High knees (seconds)','Mountain climbers (seconds)','Wall sit (seconds)','Calf raises','Leg raises','Butterfly stretch (seconds)','Side split stretch (seconds)');
+T.push(...split(`
+Pushing kick||Kicks|Drive the heel or foot blade straight through to push the opponent away.
+Crescent kick|반달차기|Kicks|An arcing kick that strikes with the inside or outside edge of the foot.
+Twisting kick|비틀어차기|Kicks|Turn the hip over as you kick, so the foot twists into the target.
+Obverse punch|바로 지르기|Strikes|Punch with the same-side hand as the front foot.
+Reverse punch|반대 지르기|Strikes|Punch with the opposite hand to the front foot. Most power comes from the hips.
+Upset punch|젖혀 지르기|Strikes|Palm-up punch delivered upwards, usually to the body.
+Fingertip thrust|손끝 찌르기|Strikes|Thrust with the fingertips to a soft target.
+Elbow strike|팔굽 타격|Strikes|Close-range strike with the point of the elbow.
+Ridge-hand strike|손날등 때리기|Strikes|Strike with the thumb side of the hand, palm up.
+Inner forearm block|안팔목 막기|Blocks|Block from outside to inside with the inner forearm.
+Outer forearm block|바깥팔목 막기|Blocks|Block from inside to outside with the outer forearm.
+Knife-hand guarding block|손날 대비 막기|Blocks|Both hands in knife-hand shape, used in L-stance.
+Close stance|모아서기|Stances|Feet together, ready for starting and finishing.
+Parallel stance|나란히 서기|Stances|Feet a shoulder width apart, toes pointing forward.
+Fixed stance|고정서기|Stances|A short, wide stance, with the rear foot about 1½ shoulder widths from the front.
+Rear foot stance|뒷발서기|Stances|Most of the weight on the back leg, front foot touching lightly.
+Low stance|낮은서기|Stances|A deep, long stance with the front thigh close to level.
+X-stance|교차서기|Stances|Cross the rear foot behind the front, on the ball of the foot.
+Kihap|기합|Fundamentals|A short shout that focuses power, used at key points in patterns.
+Bow|경례|Fundamentals|Bow from the waist to show respect on entering and leaving the training floor.`));
+T.push(...split(`
+Walking stance, low block||Line work|Step forward in a walking stance with a low block on every step. Turn and come back.
+Walking stance, middle punch||Line work|Step forward in a walking stance, punching with the same-side hand each step.
+Walking stance, rising block||Line work|Step forward with a rising block each step. Keep the elbow in.
+Walking stance, inward block||Line work|Step forward with an inward block each step, turning the hips into it.
+L-stance, knife-hand block||Line work|Step forward into an L-stance with a knife-hand guarding block each step.
+Low block, middle punch||Line work|Step forward blocking, then punch from the stance. Two counts per step.
+Front kick, punch||Line work|Front kick, land in a walking stance and punch. Repeat down the floor.
+Turning kick, reverse punch||Line work|Turning kick, land, then punch with the opposite hand.
+Side piercing kick drill||Line work|Step, chamber and thrust a side kick. Reset and repeat down the floor.
+Double kick||Line work|Kick twice with the same leg without putting the foot down, for example a front kick then a turning kick.
+Block, kick, punch||Line work|Block, kick, then punch in one flowing combination.
+Stance transitions||Line work|Move between walking stance, L-stance and sitting stance on each count without bobbing up.
+Turning drill||Line work|Step and turn 180 degrees on each pass, finishing in a stance with a block.
+Stepping punch||Line work|Step forward and punch without rising, keeping the hips level.
+Slow motion pattern line||Line work|Do the first section of a pattern at half speed, aiming for balance and clean stances.`));

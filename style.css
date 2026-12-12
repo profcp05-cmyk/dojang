@@ -34,3 +34,9 @@ table{width:100%;border-collapse:collapse;text-align:center;margin:10px 0}th{fon
 .hbar{display:grid;grid-template-columns:110px 1fr 40px;gap:8px;align-items:center;font-size:.85rem}.hbar i{background:var(--line);border-radius:4px}.hbar b{display:block;height:12px;background:var(--red);border-radius:4px}
 figure{margin:0 0 16px;text-align:center}figure svg{width:100%;max-width:320px}
 textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+.strip{display:flex;gap:8px;margin:16px 0}.strip span{flex:1;text-align:center;border:1px solid var(--line);border-radius:12px;padding:8px 0;font-size:.8rem;color:var(--mute)}.strip b{display:block;font-size:1.1rem}.strip .on{background:var(--red);border-color:var(--red);color:#fff}
+.ladder{display:flex;gap:3px;margin-top:14px}.ladder i{flex:1;height:14px;border-radius:3px;border:1px solid var(--line)}.ladder .cur{outline:2px solid var(--gold);outline-offset:2px}
+.badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}.badge{border:1px dashed var(--line);border-radius:14px;padding:12px;text-align:center;font-size:.8rem;color:var(--mute);opacity:.55}.badge b{display:block;font:700 1.8rem 'Barlow Condensed',sans-serif}.badge.got{border:1px solid var(--gold);color:var(--gold);opacity:1}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.form label{display:grid;gap:4px;font-size:.85rem;color:var(--mute)}
+.card.sel{border-color:var(--red)}
+.pool{display:flex;flex-wrap:wrap;gap:6px;max-height:260px;overflow:auto;margin:12px 0;padding:2px}.pool button{padding:6px 12px;min-height:38px;border-radius:30px;font-size:.85rem}.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.badge small{display:block;font-size:.7rem}.badge:not(.got) small{color:var(--gold)}
